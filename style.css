@@ -34,7 +34,7 @@ nav.scrolled {
   box-shadow: 0 2px 20px rgba(0,0,0,0.2);
 }
 .nav-logo img {
-  height: 80px;
+  height: 130px;
   width: auto;
   filter: brightness(0) invert(1);
   opacity: 0.95;
@@ -126,7 +126,7 @@ nav.scrolled {
   margin-bottom: 2rem;
 }
 .hero-logo img {
-  height: 110px;
+  height: 90px;
   width: auto;
   filter: brightness(0) invert(1);
   opacity: 0.9;
@@ -592,7 +592,7 @@ footer p {
   .nav-links.open { display: flex; }
   .nav-links a { font-size: 0.9rem; letter-spacing: 0.3em; }
   .nav-toggle { display: flex; z-index: 101; }
-  .hero-logo img { height: 80px; }
+  .hero-logo img { height: 110px; }
   .hero-collage { grid-template-columns: 1fr 1fr; }
 
   /* galería mobile: 1 foto grande arriba + 3 abajo en fila */
